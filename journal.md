@@ -29,3 +29,13 @@ Les empreintes changent à partir de « fix 2 », parce que le parent change :
 | wip (test-marc) | b668f90 | 9d5efba |
 | taux (nouvelle-tva) | 641a77f | 8364a34 |
 | ça marche ??? (arrondi) | 2f9b51f | 7c74f6d |
+
+## J3
+
+Prédictions avant la fusion (étape 8)
+
+Maël, 12:08 : conflit à la deuxième fusion, les deux branches modifient la même ligne de Panier.java
+La version arrondi doit l'emporter : on garde 20 % arrondi au centime, rien dans le dépôt ne justifie 5,5 %
+
+Arthur, 12:27 : conflit à la deuxième fusion. arrondi passe sans problème, puis nouvelle-tva bloque car elle modifie la même ligne de Panier.java.
+C'est arrondi qui doit l'emporter : on garde 20 % arrondi au centime, rien n'indique qu'il faut passer à 5,5 %.
